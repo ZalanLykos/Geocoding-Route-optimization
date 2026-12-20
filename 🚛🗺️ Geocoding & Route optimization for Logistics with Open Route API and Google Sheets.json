@@ -54,7 +54,7 @@
           "parameters": [
             {
               "name": "api_key",
-              "value": "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjVmNGYwMTQyYmNiNDQxNDFhYTBlYzg2MGY3ZDAwOTNkIiwiaCI6Im11cm11cjY0In0="
+              "value": "openroute key"
             },
             {
               "name": "text",
@@ -331,7 +331,7 @@
           "parameters": [
             {
               "name": "api_key",
-              "value": "eyJvcmciOiI1YjNjZTM1OTc4NTExMTAwMDFjZjYyNDgiLCJpZCI6IjVmNGYwMTQyYmNiNDQxNDFhYTBlYzg2MGY3ZDAwOTNkIiwiaCI6Im11cm11cjY0In0="
+              "value": "open route"
             },
             {
               "name": "start",
